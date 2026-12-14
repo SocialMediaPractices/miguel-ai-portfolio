@@ -54,6 +54,12 @@ Open:
 http://localhost:3000
 ```
 
+## Verify before opening a pull request
+
+Run `npm ci` and then `npm run verify` with Node.js 24. This runs lint, a tracker
+smoke test with synthetic data in a temporary directory, and a production build.
+Pull requests targeting `main` run the same checks without deploying.
+
 ## Public-safe demo assets
 
 Demo screenshots are stored under:
